@@ -1,0 +1,7 @@
+tools/
+renders/
+final/
+voices/*.wav
+assets/cache/
+__pycache__/
+voices/models/*.onnx
